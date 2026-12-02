@@ -1,5 +1,12 @@
 # Changelog
 
+## 2.10.15
+
+- 已同步至上游 Music Assistant 2.10.15
+- Synced to upstream Music Assistant 2.10.15
+- 上游发布说明: https://github.com/music-assistant/server/releases/tag/2.10.15
+- Upstream release notes: https://github.com/music-assistant/server/releases/tag/2.10.15
+
 ## 2.10.14
 
 - 已同步至上游 Music Assistant 2.10.14
