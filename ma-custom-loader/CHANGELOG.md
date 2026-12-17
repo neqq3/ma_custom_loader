@@ -1,5 +1,12 @@
 # Changelog
 
+## 2.11.0
+
+- 已同步至上游 Music Assistant 2.11.0
+- Synced to upstream Music Assistant 2.11.0
+- 上游发布说明: https://github.com/music-assistant/server/releases/tag/2.11.0
+- Upstream release notes: https://github.com/music-assistant/server/releases/tag/2.11.0
+
 ## 2.10.16
 
 - 已同步至上游 Music Assistant 2.10.16
